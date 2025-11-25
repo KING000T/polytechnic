@@ -1,0 +1,8 @@
+{
+  "status": "commited",
+  "type": "backend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:8080",
+  "backendAuthType": "Bearer token",
+  "backendCredential": "sxJ4iV9lDRThWsXjQek5G0Nq6uk1"
+}

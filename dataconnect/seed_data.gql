@@ -1,0 +1,130 @@
+mutation CreateSeedData @auth(level: PUBLIC, insecureReason: "This mutation is safe to expose to the public as it populates the database with seed data.") {
+  user_insertMany(data: [
+    {
+      id: "550e8400-e29b-41d4-a716-446655440000",
+      createdAt: "2024-04-28T12:00:00Z",
+      department: "Engineering",
+      displayName: "Demo User 1",
+      email: "demo1@example.com",
+      firebaseAuthId: "auth000000000000000000000000000001",
+      role: "student",
+      studentId: "12345"
+    },
+    {
+      id: "550e8400-e29b-41d4-a716-446655440001",
+      createdAt: "2024-04-28T13:00:00Z",
+      department: "Science",
+      displayName: "Demo User 2",
+      email: "demo2@example.com",
+      firebaseAuthId: "auth000000000000000000000000000002",
+      role: "faculty",
+      studentId: null
+    }
+  ])
+  facility_insertMany(data: [
+    {
+      id: "660f9511-e3aa-52e5-b827-557766551111",
+      capacity: 50,
+      createdAt: "2024-04-28T14:00:00Z",
+      department: "Engineering",
+      description: "Engineering Lab",
+      location: "Building A, Room 101",
+      name: "Eng Lab A",
+      type: "lab"
+    },
+    {
+      id: "660f9511-e3aa-52e5-b827-557766551112",
+      capacity: 30,
+      createdAt: "2024-04-28T15:00:00Z",
+      department: "Science",
+      description: "Science Lab",
+      location: "Building B, Room 201",
+      name: "Sci Lab B",
+      type: "lab"
+    }
+  ])
+  booking_insertMany(data: [
+    {
+      id: "7701a622-f4bb-63f6-c938-668877662222",
+      facilityId: "660f9511-e3aa-52e5-b827-557766551111",
+      userId: "550e8400-e29b-41d4-a716-446655440000",
+      bookingDate: "2024-05-01",
+      createdAt: "2024-04-29T08:00:00Z",
+      endTime: "2024-05-01T17:00:00Z",
+      purpose: "Lab session",
+      startTime: "2024-05-01T09:00:00Z",
+      status: "confirmed"
+    },
+    {
+      id: "7701a622-f4bb-63f6-c938-668877662223",
+      facilityId: "660f9511-e3aa-52e5-b827-557766551112",
+      userId: "550e8400-e29b-41d4-a716-446655440001",
+      bookingDate: "2024-05-02",
+      createdAt: "2024-04-29T10:00:00Z",
+      endTime: "2024-05-02T12:00:00Z",
+      purpose: "Research",
+      startTime: "2024-05-02T10:00:00Z",
+      status: "pending"
+    }
+  ])
+  event_insertMany(data: [
+    {
+      id: "8802b733-05cc-7407-da49-779988773333",
+      createdById: "550e8400-e29b-41d4-a716-446655440000",
+      createdAt: "2024-04-30T10:00:00Z",
+      description: "A lecture about quantum physics",
+      eventDate: "2024-05-10T14:00:00Z",
+      location: "Building C, Auditorium",
+      title: "Quantum Physics Lecture",
+      type: "lecture"
+    },
+    {
+      id: "8802b733-05cc-7407-da49-779988773334",
+      createdById: "550e8400-e29b-41d4-a716-446655440001",
+      createdAt: "2024-04-30T11:00:00Z",
+      description: "A workshop about machine learning",
+      eventDate: "2024-05-15T10:00:00Z",
+      location: "Building D, Room 301",
+      title: "Machine Learning Workshop",
+      type: "workshop"
+    }
+  ])
+  fAQ_insertMany(data: [
+    {
+      id: "9903c844-16dd-8518-eb5a-88aabb884444",
+      answer: "You can book a facility via the online portal.",
+      category: "Booking",
+      createdAt: "2024-04-30T12:00:00Z",
+      question: "How can I book a facility?"
+    },
+    {
+      id: "9903c844-16dd-8518-eb5a-88aabb884445",
+      answer: "You can submit a grievance via the online portal.",
+      category: "Grievance",
+      createdAt: "2024-04-30T13:00:00Z",
+      question: "How can I submit a grievance?"
+    }
+  ])
+  grievance_insertMany(data: [
+    {
+      id: "aa04d955-27ee-9629-fc6b-99bbcc995555",
+      userId: "550e8400-e29b-41d4-a716-446655440000",
+      createdAt: "2024-04-30T14:00:00Z",
+      description: "The lab equipment is not working properly.",
+      resolutionDetails: null,
+      resolvedAt: null,
+      status: "open",
+      title: "Lab equipment issue"
+    },
+    {
+      id: "aa04d955-27ee-9629-fc6b-99bbcc995556",
+      userId: "550e8400-e29b-41d4-a716-446655440001",
+      createdAt: "2024-04-30T15:00:00Z",
+      description: "The workshop was not well organized.",
+      resolutionDetails: null,
+      resolvedAt: null,
+      status: "pending",
+      title: "Workshop organization issue"
+    }
+  ])
+}

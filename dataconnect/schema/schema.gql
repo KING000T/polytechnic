@@ -1,0 +1,57 @@
+type User @table {
+  firebaseAuthId: String!
+  role: String!
+  displayName: String!
+  email: String!
+  createdAt: Timestamp!
+  department: String
+  studentId: String
+}
+
+type Facility @table {
+  name: String!
+  type: String!
+  capacity: Int!
+  createdAt: Timestamp!
+  description: String
+  location: String
+  department: String
+}
+
+type Booking @table {
+  user: User!
+  facility: Facility!
+  startTime: Timestamp!
+  endTime: Timestamp!
+  bookingDate: Date!
+  status: String!
+  createdAt: Timestamp!
+  purpose: String
+}
+
+type Event @table {
+  title: String!
+  description: String!
+  type: String!
+  eventDate: Timestamp!
+  createdAt: Timestamp!
+  location: String
+  createdBy: User
+}
+
+type Grievance @table {
+  user: User!
+  title: String!
+  description: String!
+  status: String!
+  createdAt: Timestamp!
+  resolutionDetails: String
+  resolvedAt: Timestamp
+}
+
+type FAQ @table {
+  question: String!
+  answer: String!
+  category: String!
+  createdAt: Timestamp!
+}

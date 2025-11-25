@@ -38,7 +38,7 @@ export default function Navigation() {
               <span className="text-primary-foreground font-bold text-xl">GP</span>
             </div>
             <span className="font-bold text-lg text-foreground hidden sm:inline">
-              Government Polytechnic
+              ABC Polytechnic
             </span>
           </Link>
 

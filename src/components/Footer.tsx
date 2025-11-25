@@ -8,9 +8,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* About */}
           <div>
-            <h3 className="font-bold text-lg mb-4">Government Polytechnic Sundernagar</h3>
+            <h3 className="font-bold text-lg mb-4">ABC Polytechnic</h3>
             <p className="text-sm text-muted-foreground">
-              A premier technical education institution in Himachal Pradesh, offering quality education in various engineering disciplines.
+              A premier technical education institution offering quality education in various engineering disciplines.
             </p>
           </div>
 
@@ -48,7 +48,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-border mt-8 pt-6 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Government Polytechnic Sundernagar. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} ABC Polytechnic. All rights reserved.</p>
         </div>
       </div>
     </footer>

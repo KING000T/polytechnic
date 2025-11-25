@@ -65,7 +65,7 @@ export default function Announcements() {
           </div>
           <h1 className="text-4xl font-bold mb-4">Announcements</h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Stay updated with the latest news and important notifications from Government Polytechnic Sundernagar
+            Stay updated with the latest news and important notifications from ABC Polytechnic
           </p>
         </div>
 

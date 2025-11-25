@@ -27,7 +27,7 @@ export default function Home() {
         
         <div className="relative z-10 container mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-primary-foreground mb-6">
-            Government Polytechnic Sundernagar
+            ABC Polytechnic
           </h1>
           <p className="text-xl md:text-2xl text-primary-foreground/90 mb-8 max-w-3xl mx-auto">
             Empowering Future Engineers with Quality Technical Education
@@ -71,7 +71,7 @@ export default function Home() {
             <div>
               <h2 className="text-3xl font-bold mb-6">About Our Institute</h2>
               <p className="text-muted-foreground mb-4">
-                Government Polytechnic Sundernagar is a premier technical education institution located in the scenic Mandi district of Himachal Pradesh. Established with a vision to provide quality technical education, we have been serving the region for over 25 years.
+                ABC Polytechnic is a premier technical education institution. Established with a vision to provide quality technical education, we have been serving students for over 25 years.
               </p>
               <p className="text-muted-foreground mb-4">
                 Our institute offers diploma programs in Civil Engineering, Mechanical Engineering, Electrical Engineering, and Computer Science Engineering. We are committed to developing skilled professionals who can contribute to the technological advancement of our nation.

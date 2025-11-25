@@ -2,8 +2,10 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { useNavigate } from 'react-router-dom';
 
 export default function Admissions() {
+  const navigate = useNavigate();
   const courses = [
     {
       name: 'Diploma in Civil Engineering',
@@ -62,7 +64,7 @@ export default function Admissions() {
         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold mb-4">Admissions</h1>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Join Government Polytechnic Sundernagar and start your journey towards a successful technical career
+            Join ABC Polytechnic and start your journey towards a successful technical career
           </p>
         </div>
 
@@ -117,7 +119,7 @@ export default function Admissions() {
                         <p className="text-sm text-muted-foreground">{course.eligibility}</p>
                       </div>
                     </div>
-                    <Button>Apply Now</Button>
+                    <Button onClick={() => navigate('/contact')}>Apply Now</Button>
                   </div>
                 </CardContent>
               </Card>
